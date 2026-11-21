@@ -1,4 +1,3 @@
-// ---------- Mobile menu toggle ----------
 const menuToggle = document.getElementById('menuToggle');
 const navLinks = document.getElementById('navLinks');
 
@@ -8,7 +7,6 @@ menuToggle.addEventListener('click', function () {
   menuToggle.setAttribute('aria-expanded', isOpen);
 });
 
-// Close the menu after a link is tapped (mobile)
 navLinks.querySelectorAll('a').forEach(function (link) {
   link.addEventListener('click', function () {
     navLinks.classList.remove('open');
@@ -17,7 +15,6 @@ navLinks.querySelectorAll('a').forEach(function (link) {
   });
 });
 
-// ---------- Highlight the current page ----------
 const currentPage = window.location.pathname.split('/').pop() || 'index.html';
 
 document.querySelectorAll('.nav-link').forEach(function (link) {
@@ -26,8 +23,7 @@ document.querySelectorAll('.nav-link').forEach(function (link) {
   }
 });
 
-// ---------- Cart item counter ----------
-// Cart is stored in localStorage as: [{ id, name, price, quantity }, ...]
+
 function updateCartCount() {
   const cartCount = document.getElementById('cartCount');
   let total = 0;

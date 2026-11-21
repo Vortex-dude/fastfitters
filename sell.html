@@ -48,15 +48,67 @@
   <main>
     <section class="section narrow">
       <h1>Sell your clothes</h1>
-      <p>Fill in the details below. This demo checks your entries but does not store the listing.</p>
+      <p>Fill in the details below. (This demo checks your entries but does not store the listing.)</p>
       <form id="sellForm" novalidate>
-      <div class="field"><label for="title">Item title</label><input id="title" name="title" type="text" placeholder="e.g. Vintage denim jacket"><small class="error" id="err-title"></small></div>
-      <div class="field"><label for="price">Price (Rs)</label><input id="price" name="price" type="number" placeholder="e.g. 1500"><small class="error" id="err-price"></small></div>
-      <div class="field"><label for="category">Category</label><select id="category" name="category"><option value="">Choose...</option><option value="hoodies">Hoodies</option><option value="pants">Pants</option><option value="socks">Socks</option><option value="tshirts">T-shirts</option></select><small class="error" id="err-category"></small></div>
-      <div class="field"><label for="size">Size</label><select id="size" name="size"><option value="">Choose...</option><option value="S">S</option><option value="M">M</option><option value="L">L</option><option value="XL">XL</option><option value="One size">One size</option></select><small class="error" id="err-size"></small></div>
-      <div class="field"><label for="condition">Condition</label><select id="condition" name="condition"><option value="">Choose...</option><option value="Like new">Like new</option><option value="Good">Good</option><option value="Fair">Fair</option></select><small class="error" id="err-condition"></small></div>
-      <div class="field"><label for="image">Image link (optional)</label><input id="image" name="image" type="text" placeholder="https://..."><small class="error" id="err-image"></small></div>
-      <div class="field"><label for="desc">Description</label><textarea id="desc" name="desc" rows="4" placeholder="Fit, flaws, brand, how it was worn"></textarea><small class="error" id="err-desc"></small></div>
+      <div class="field">
+        <label for="title">Item title</label>
+        <input id="title" name="title" type="text" placeholder="e.g. Vintage denim jacket">
+        <small class="error" id="err-title"></small>
+      </div>
+      
+      <div class="field">
+        <label for="price">Price (Rs)</label>
+        <input id="price" name="price" type="number" placeholder="e.g. 1500">
+        <small class="error" id="err-price"></small>
+      </div>
+
+      <div class="field">
+        <label for="category">Category</label>
+        <select id="category" name="category">
+          <option value="">Choose...</option>
+          <option value="hoodies">Hoodies</option>
+          <option value="pants">Pants</option>
+          <option value="socks">Socks</option>
+          <option value="tshirts">T-shirts</option>
+        </select>
+        <small class="error" id="err-category"></small>
+      </div>
+
+      <div class="field">
+        <label for="size">Size</label>
+        <select id="size" name="size">
+          <option value="">Choose...</option>
+          <option value="S">S</option>
+          <option value="M">M</option>
+          <option value="L">L</option>
+          <option value="XL">XL</option>
+          <option value="One size">One size</option>
+        </select><small class="error" id="err-size"></small>
+      </div>
+
+      <div class="field">
+        <label for="condition">Condition</label>
+        <select id="condition" name="condition">
+          <option value="">Choose...</option>
+          <option value="Like new">Like new</option>
+          <option value="Good">Good</option>
+          <option value="Fair">Fair</option>
+        </select>
+        <small class="error" id="err-condition"></small>
+      </div>
+
+      <div class="field">
+        <label for="image">Image link (optional)</label>
+        <input id="image" name="image" type="text" placeholder="https://...">
+        <small class="error" id="err-image"></small>
+      </div>
+
+      <div class="field">
+        <label for="desc">Description</label>
+        <textarea id="desc" name="desc" rows="4" placeholder="Fit, flaws, brand, how it was worn"></textarea>
+        <small class="error" id="err-desc"></small>
+      </div>
+      
         <button class="btn" type="submit">Submit listing</button>
       </form>
       <p class="success" id="sellMsg" hidden>Listing submitted. Thank you for selling on FastFitters!</p>

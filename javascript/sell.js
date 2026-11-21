@@ -1,4 +1,3 @@
-// Sell form validation
 const sellForm = document.getElementById('sellForm');
 
 if (sellForm) {

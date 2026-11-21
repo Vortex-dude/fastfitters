@@ -1,4 +1,3 @@
-// Product details page: reads ?id= from the URL
 const detailBox = document.getElementById('productDetail');
 
 if (detailBox) {

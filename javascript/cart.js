@@ -1,4 +1,3 @@
-// Cart logic. The cart lives in localStorage as [{ id, name, price, quantity }]
 function getCart() {
   try {
     return JSON.parse(localStorage.getItem('cart')) || [];
