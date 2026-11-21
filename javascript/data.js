@@ -1,18 +1,105 @@
-// Mock product data (no backend). Add photos to the images/ folder using these file names.
-const products = [
-  { id: 1,  name: 'Denim Trucker Jacket',    category: 'jackets',    price: 3200, size: 'M',  condition: 'Good',     image: 'sources/images/p1.jpg',  desc: 'Classic washed denim jacket with a worn-in fade. Sturdy buttons, no tears.' },
-  { id: 2,  name: 'Corduroy Jacket',         category: 'jackets',    price: 2800, size: 'L',  condition: 'Like new', image: 'sources/images/p2.jpg',  desc: 'Brown corduroy jacket with a warm lining. Worn only a few times.' },
-  { id: 3,  name: 'Oversized Graphic Hoodie', category: 'hoodies',   price: 1800, size: 'L',  condition: 'Good',     image: 'sources/images/p3.jpg',  desc: 'Heavy cotton hoodie with a faded front print. Very comfortable fit.' },
-  { id: 4,  name: 'Zip-Up Fleece Hoodie',    category: 'hoodies',    price: 1500, size: 'M',  condition: 'Fair',     image: 'sources/images/p4.jpg',  desc: 'Soft fleece with a small pill on the cuffs. Zip works smoothly.' },
-  { id: 5,  name: 'Retro Band T-Shirt',      category: 'vintage',    price: 900,  size: 'M',  condition: 'Good',     image: 'sources/images/p5.jpg',  desc: 'Soft thin cotton tee with a cracked vintage print.' },
-  { id: 6,  name: '70s Striped Polo',        category: 'vintage',    price: 1100, size: 'S',  condition: 'Like new', image: 'sources/images/p6.jpg',  desc: 'Retro striped polo in earthy colours. No stains or fading.' },
-  { id: 7,  name: 'Baggy Cargo Pants',       category: 'streetwear', price: 2000, size: 'L',  condition: 'Good',     image: 'sources/images/p7.jpg',  desc: 'Relaxed cargo pants with six pockets and an adjustable hem.' },
-  { id: 8,  name: 'Boxy Street Tee',         category: 'streetwear', price: 1000, size: 'XL', condition: 'Like new', image: 'sources/images/p8.jpg',  desc: 'Heavyweight boxy tee in a washed black finish.' },
-  { id: 9,  name: 'Flannel Check Shirt',     category: 'shirts',     price: 1300, size: 'M',  condition: 'Good',     image: 'sources/images/p9.jpg',  desc: 'Green and cream flannel, soft after many washes.' },
-  { id: 10, name: 'Linen Button-Up Shirt',   category: 'shirts',     price: 1400, size: 'L',  condition: 'Like new', image: 'sources/images/p10.jpg', desc: 'Light linen shirt, ideal for hot Karachi days.' },
-  { id: 11, name: 'Straight Fit Blue Jeans', category: 'jeans',      price: 2200, size: 'M',  condition: 'Good',     image: 'sources/images/p11.jpg', desc: 'Mid-blue straight jeans with a natural fade.' },
-  { id: 12, name: 'Wide-Leg Black Jeans',    category: 'jeans',      price: 2400, size: 'L',  condition: 'Fair',     image: 'sources/images/p12.jpg', desc: 'Wide-leg black denim with light fading at the knees.' }
+// Demo catalog backed by the photos in resources/Images.
+// Each file is written as [ 'file name.jpg', price ] so every item has its own price.
+const imageCatalog = [
+  { category: 'hoodies',
+    folder: 'Hoodies',
+    size: 'M',
+    files: [
+      ['Brooklyn varsity.jpg', 2800],
+      ['Core wine.jpg', 2200],
+      ['Triple eight hoodie.jpg', 2200],
+      ['SpiderMan hoodie.jpg', 2400],
+      ['Plain Black hoodie.jpg', 1700],
+      ['Cherry hoodie.jpg', 2500],
+      ['Plain Brown hoodie.jpg', 1600],
+      ['Split vision.jpg', 3000]
+    ] },
+
+  { category: 'pants',
+    folder: 'Pants',
+    size: 'M',
+    files: [
+      ['Caty Washed wide-Leg Jeans.jpg', 1800],
+      ['Faded black wide-leg.jpg', 2400],
+      ['M3 JEANS.jpg', 2200],
+      ['Retro Low Waist Cargo Pants.jpg', 2500],
+      ['black_cargo.jpg', 1500],
+      ['black_pants.jpg', 1600],
+      ['blue_jeans.jpg', 1430],
+      ['jeans.jpg', 1900],
+      ['jeans_black.jpg', 2100],
+      ['lightwash_jeans.jpg', 2200],
+      ['oversized_blackjeans.jpg', 2350],
+      ['R1 sweatpant.jpg', 1900],
+      ['wideleg-jeans.jpg', 2450]
+    ] },
+
+  { category: 'socks',
+    folder: 'Socks',
+    size: 'One size',
+    files: [
+      ['Batman cozy socks.jpg', 500],
+      ['Joker socks.jpg', 300],
+      ['Watermelon sock.jpg', 200],
+      ['Chicken socks.jpg', 450],
+      ['Dino socks.jpg', 220],
+      ['Spongebob socks.jpg', 500]
+    ] },
+
+  { category: 't-shirts',
+    folder: 'T-shirts',
+    size: 'M',
+    files: [
+      ['Bloom .jpg', 900],
+      ['Fragment 97 collage tee.jpg', 1200],
+      ['GREAT TI.DI.jpg', 1000],
+      ['Nirvana angel tee.jpg', 1500],
+      ['Purple star tee.jpg', 950],
+      ['Strawberry tee.jpg', 1350],
+      ['Street Star Patch Tee.jpg', 1100],
+      ['Teal angelion tee.jpg', 1050],
+      ['Vinatage white tee.jpg', 800],
+      ['Washed Cotton Faux 2-Piece Long Sleeve T-Shirt with Pocket.jpg', 1600],
+      ['blackndwhite_stripedshirt.jpg', 900],
+      ['charcoal layered long sleeve.jpg', 1400],
+      ['dropshoulder_greyshirt.jpg', 1000],
+      ['japanese print tee.jpg', 1150],
+      ['naruto tee.jpg', 1250],
+      ['oversized_blacktshirt.jpg', 950],
+      ['phoebe bridgers tee.jpg', 1300],
+      ['pink_tshirt.jpg', 700],
+      ['purple_tshirt.jpg', 750],
+      ['skyblue_tshirt.jpg', 800],
+      ['tshirt_blue.jpg', 850],
+      ['venom tee.jpg', 1350]
+    ] }
 ];
+
+const categoryLabels = {
+  'hoodies': 'Hoodies',
+  'pants': 'Pants',
+  'socks': 'Socks',
+  't-shirts': 'T-shirts'
+};
+
+const products = imageCatalog.reduce(function (all, group) {
+  group.files.forEach(function (item) {
+    const file = item[0];
+    const price = item[1];
+    const name = file.replace(/\.jpg$/i, '').replace(/_/g, ' ').trim();
+    all.push({
+      id: all.length + 1,
+      name: name,
+      category: group.category,
+      price: price,
+      size: group.size,
+      condition: 'Good',
+      image: 'resources/Images/' + group.folder + '/' + encodeURIComponent(file),
+      desc: name
+    });
+  });
+  return all;
+}, []);
 
 function formatPrice(n) {
   return 'Rs ' + n.toLocaleString('en-US');
@@ -23,7 +110,7 @@ function cardHTML(p) {
     '<a href="product.html?id=' + p.id + '">' +
     '<div class="thumb" style="background-image:url(\'' + p.image + '\')"><span class="tag">' + p.condition + '</span></div>' +
     '<h3>' + p.name + '</h3></a>' +
-    '<p class="meta">Size ' + p.size + ', ' + p.category + '</p>' +
+    '<p class="meta">Size ' + p.size + ', ' + categoryLabels[p.category] + '</p>' +
     '<div class="row"><strong>' + formatPrice(p.price) + '</strong>' +
     '<button class="btn small" data-add="' + p.id + '">Add to cart</button></div></article>';
 }

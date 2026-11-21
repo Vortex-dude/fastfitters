@@ -13,7 +13,7 @@ if (grid) {
   const maxPrice = document.getElementById('maxPrice');
   const sort = document.getElementById('sort');
 
-  // The navbar dropdown links to shop.html?category=jackets etc.
+  // The navbar dropdown links to shop.html?category=... .
   const fromUrl = new URLSearchParams(window.location.search).get('category');
   if (fromUrl) category.value = fromUrl;
 

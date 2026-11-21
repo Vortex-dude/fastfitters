@@ -228,7 +228,9 @@ h3 { font-size: 1.1rem; margin: 10px 0 4px; }
 .hero h1 { font-size: 3.4rem; }
 .hero p { max-width: 52ch; margin: 0 auto 20px; }
 .cat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; }
-.cat-grid a { padding: 28px 12px; text-align: center; font: 500 1.2rem var(--font-heading); color: var(--sage-900); background: var(--sage-200); border-radius: 6px; transition: background-color .2s, color .2s; }
+.cat-grid a { overflow: hidden; padding: 8px; text-align: center; font: 500 1.2rem var(--font-heading); color: var(--sage-900); background: var(--sage-200); border-radius: 6px; transition: background-color .2s, color .2s; }
+.cat-grid img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; }
+.cat-grid span { display: block; padding: 10px 4px 4px; }
 .cat-grid a:hover { background: var(--sage-700); color: var(--white); }
 .banner { padding: 56px 24px; text-align: center; background: var(--sage-700); }
 .banner h2 { color: var(--cream); max-width: 28ch; margin: 0 auto; }
