@@ -1,5 +1,3 @@
-// Demo catalog backed by the photos in resources/Images.
-// Each file is written as [ 'file name.jpg', price ] so every item has its own price.
 const imageCatalog = [
   { category: 'hoodies',
     folder: 'Hoodies',
